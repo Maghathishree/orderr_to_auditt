@@ -1,0 +1,6 @@
+{
+  "name": "Order-to-Audit",
+  "description": "Production, BOM inventory ledger, mobile field ordering, GST invoicing, and audit system for a small South Indian food factory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
